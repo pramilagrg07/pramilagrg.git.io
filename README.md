@@ -1,103 +1,179 @@
-<div align="center">
+# Hi there, I'm Pramila! 👋
 
-# Hi there, I'm Pramila 👋
+### 💻 BSc Data Science Student | Aspiring Data Analyst | Creative Thinker
 
-**BSc Data Science Student • Aspiring Data Analyst • Visual Artist**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=BB9AF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Data+Science+Enthusiast;Learning+Python+%26+R;Turning+Data+into+Insights;Creativity+meets+Technology!" alt="Typing SVG" />
+</p>
 
-*Blending analytical accuracy with artistic creativity to turn raw data into clear, compelling stories.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pramila-grg-531a37457)
-[![Mastodon](https://img.shields.io/badge/Mastodon-%232B90D9.svg?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@PramilaGrg)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pramilagrg888@gmail.com)
-
-![](https://komarev.com/ghpvc/?username=pramilagrg07&label=Profile%20Views&color=0e75b6&style=flat-square)
-
-</div>
+<p align="center">
+  <a href="https://github.com/pramilagrg07">
+    <img src="https://img.shields.io/badge/GitHub-pramilagrg07-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/pramila-grg-531a37457/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://mastodon.social/@PramilaGrg">
+    <img src="https://img.shields.io/badge/Mastodon-Follow-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 💫 About Me
 
-- 🎓 Pursuing **BSc Data Science (2025–Present)** at **The British College (Keele University)**, based in **Tokha, Kathmandu**.
-- 📊 Detail-oriented with strong numerical accuracy and practical **Microsoft Excel**, **Data Management**, and **Jupyter Notebook** workflows.
-- 🌱 Building skills in **Python**, **R**, and **Java** for data analysis and problem-solving.
-- 🗂️ Familiar with project coordination and documentation using **ClickUp** and **MS Word**.
-- 🌐 Bilingual communicator: **Nepali (Native)** and **English (Fluent)**.
-- 🤝 Open to collaborating on **Data Analysis**, **Research Internships**, and data-driven projects.
-- 🎨 **Beyond the code:** Sketching, crocheting, adapting to different art formats, and getting lost in fiction novels.
+🎓 Currently pursuing a **BSc in Data Science** at The British College.
+
+📊 Interested in data analysis, data visualization, research, and exploring real-world applications of data.
+
+🌱 Currently learning **Python and R** to strengthen my analytical and programming skills.
+
+💻 Familiar with Java, Jupyter Notebook, Microsoft Excel, and project management tools.
+
+🤝 Open to collaborating on data analysis, research, and beginner-friendly data science projects.
+
+🎨 Beyond technology, I'm passionate about sketching, crocheting, and exploring different forms of art.
+
+📚 I believe creativity and analytical thinking can work together to solve problems and communicate ideas.
 
 ---
 
-## 🚀 Projects & Community Impact
+## 🛠️ Tech Stack & Tools
 
-- **Student Result Analysis Tool:** Built a data analysis project focused on accuracy, clean organization, and attention to detail.
-- **Digital Literacy Campaigns:** Voluntarily helped lead community awareness sessions supporting people from diverse backgrounds.
-- **Environmental Initiatives:** Active participant in student-led sustainability programs focused on teamwork and natural resource protection.
+### 📊 Data Science & Analysis
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
+
+### 💻 Programming & Development
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+</p>
+
+### 🗄️ Databases & Version Control
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+### 📋 Productivity & Project Management
+
+<p>
+  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" />
+  <img src="https://img.shields.io/badge/MS_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
+</p>
+
+### 🎨 Creative Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sketch-F7B500?style=for-the-badge&logo=sketch&logoColor=black" />
+</p>
 
 ---
 
-## 💻 Tech Stack
+## 📌 Featured Projects
 
-**Data Science, Spreadsheets & Tools**  
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
+### 📊 Student Result Analysis Tool
 
-**Programming Languages & Frameworks**  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+A data analysis project focused on organizing student performance data, maintaining numerical accuracy, and presenting meaningful results.
 
-**Databases**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+**Focus areas:**
+- Data organization
+- Numerical accuracy
+- Result analysis
+- Clear presentation of information
 
-**Cloud, Deployment & Version Control**  
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+🔗 [Explore my GitHub repositories](https://github.com/pramilagrg07?tab=repositories)
 
-**Art & Design Tools**  
-![Adobe](https://img.shields.io/badge/Adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black)
+> More data analysis and research projects coming soon!
 
 ---
 
-## 📊 GitHub Stats
+## 📈 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pramilagrg07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramilagrg07&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-<img height="170em" src="https://github-readme-stats.shion.dev/api?username=pramilagrg07&show_icons=true&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="Pramila's GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=pramilagrg07&layout=compact&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="Top Languages" />
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpramilagrg07&query=%24.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=7aa2f7" alt="Public Repository Count" />
+</p>
 
-<br/>
+---
 
-<img src="https://streak-stats.demolab.com/?user=pramilagrg07&theme=dark&hide_border=false" alt="GitHub Streak" />
+## 🔥 Contribution Streak
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pramilagrg07&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 📅 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pramilagrg07&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" width="100%" />
+</p>
+
+---
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=pramilagrg07&theme=onedark&no-frame=false&no-bg=true&margin-w=4&row=1)
-
-</div>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=pramilagrg07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+</p>
 
 ---
 
-<div align="center">
-  <sub>⭐️ Thanks for visiting! Feel free to reach out if you'd like to collaborate on data analysis, research, or creative tech projects.</sub>
-</div>
+## 🌱 Currently Exploring
+
+- Data analysis using Python and R
+- Data visualization and storytelling
+- Statistical analysis
+- Research methodologies
+- Real-world applications of Data Science
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in learning, sharing ideas, and collaborating on meaningful projects.
+
+<p align="center">
+  <a href="https://github.com/pramilagrg07">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/pramila-grg-531a37457/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://mastodon.social/@PramilaGrg">
+    <img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Blending analytical thinking with artistic creativity to turn data into meaningful stories."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pramilagrg07&label=Profile%20Views&color=bb9af7&style=flat-square" alt="Profile Views" />
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Have a wonderful day.
+</p>
